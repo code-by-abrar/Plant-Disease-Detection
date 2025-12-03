@@ -1,0 +1,44 @@
+Plant Disease Detection Prototype
+
+A prototype deep learning model for detecting plant diseases from leaf images. This model is in early development and demonstrates how leaf images can be classified into different plant disease categories.
+
+🔹 Overview
+
+This prototype aims to:
+
+Demonstrate automatic detection of plant diseases.
+
+Classify leaves of different plants and detect their disease status.
+
+Serve as a starting point for further improvements in plant disease detection models.
+
+Note: This is not yet optimized for production and may require additional training and fine-tuning.
+
+🗂️ Supported Classes
+ID	Name
+0	Apple Scab Leaf
+1	Apple Leaf
+2	Apple Rust Leaf
+3	Bell Pepper Leaf
+4	Bell Pepper Leaf Spot
+5	Blueberry Leaf
+6	Cherry Leaf
+7	Corn Gray Leaf Spot
+8	Corn Leaf Blight
+9	Corn Rust Leaf
+10	Peach Leaf
+11	Potato Leaf
+12	Potato Leaf Early Blight
+13	Potato Leaf Late Blight
+14	Raspberry Leaf
+15	Soyabean Leaf
+16	Squash Powdery Mildew Leaf
+17	Strawberry Leaf
+18	Tomato Early Blight Leaf
+19	Tomato Septoria Leaf Spot
+20	Tomato Leaf
+21	Tomato Leaf Bacterial Spot
+25	Tomato Mold Leaf
+26	Tomato Two Spotted Spider Mites Leaf
+27	Grape Leaf
+28	Grape Leaf Black Rot
